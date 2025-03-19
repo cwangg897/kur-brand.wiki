@@ -1,0 +1,14 @@
+### 기능 생각나는대로
+- snowflake
+- MDC 로깅
+- build(jib)
+- k6 테스트 
+- network
+- streaming 
+- kafka (buf)
+- 추천 시스템 
+- mysql to mongodb
+- redis filter, bit 
+- DLQ 
+- Es
+- monitoring 
